@@ -1,0 +1,8 @@
+pemeriksaan,jumlah,persen
+Kunjungan diabetesMed=='Yes' tetapi med_count==0,0,0.0
+Kunjungan diabetesMed=='No' tetapi med_count>0,0,0.0
+Kunjungan change=='Ch' tetapi tidak ada Up/Down di 23 kolom,19308,18.9729
+Kunjungan change=='No' tetapi ada Up/Down di 23 kolom,0,0.0
+Kunjungan dengan number_diagnoses > 3,97689,95.9938
+Kunjungan tanpa kode 250/250.xx pada diag_1..diag_3,63742,62.6359
+Kunjungan dengan gender == 'Unknown/Invalid',3,0.0029

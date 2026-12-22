@@ -1,0 +1,10 @@
+antecedent_item,consequent_item,antecedent_nama,consequent_nama,support,confidence,lift,melibatkan_dx_250
+dx_715,med_metformin,715 osteoartrosis dan gangguan terkait (perlu verifikasi),metformin,0.012181696000915057,0.399624765478424,1.8752201088444451,False
+dx_250 + dx_401,med_metformin,250 diabetes mellitus + 401 hipertensi esensial,metformin,0.023333952903161235,0.32757928542753917,1.5371501376777938,True
+dx_250 + dx_276,med_insulin,"250 diabetes mellitus + 276 gangguan cairan, elektrolit, dan asam-basa",insulin,0.03074019530747344,0.7380707174733951,1.4450871745928762,True
+dx_584,med_insulin,584 gagal ginjal akut (perlu verifikasi),insulin,0.024091734461903606,0.67078025477707,1.3133374894844367,False
+dx_250 + dx_707,med_insulin,250 diabetes mellitus + 707 ulkus kronis pada kulit (perlu verifikasi),insulin,0.01062323958765245,0.6645796064400715,1.3011970845424399,True
+dx_038,med_insulin,038 septikemia (perlu verifikasi),insulin,0.012381864714545117,0.6590563165905632,1.2903828967767923,False
+dx_518,med_insulin,518 penyakit paru lainnya (perlu verifikasi),insulin,0.017143020545888676,0.6587912087912088,1.289863835565364,False
+dx_250 + dx_682,med_insulin,250 diabetes mellitus + 682 selulitis dan abses lainnya,insulin,0.013025264151213165,0.6511794138670479,1.2749605113172608,True
+dx_707,med_insulin,707 ulkus kronis pada kulit (perlu verifikasi),insulin,0.018143864114038975,0.6190243902439024,1.2120033838544533,False

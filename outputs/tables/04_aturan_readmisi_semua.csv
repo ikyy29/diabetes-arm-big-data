@@ -1,0 +1,396 @@
+antecedent_item,antecedent_nama,consequent_item,panjang_antecedent,support,confidence,lift
+pt_hba1c_tidak + pt_riwayat_inap_2+ + pt_usia_>60,HbA1c tidak diperiksa + riwayat inap 2+ + usia >60 th,readmit_30,3,0.0047325603008249815,0.2293832293832294,2.553038263254686
+pt_riwayat_inap_2+ + pt_usia_>60,riwayat inap 2+ + usia >60 th,readmit_30,2,0.00520438655438155,0.22262996941896024,2.4778743938783414
+pt_hba1c_tidak + pt_riwayat_inap_2+,HbA1c tidak diperiksa + riwayat inap 2+,readmit_30,2,0.006548376488754807,0.220616570327553,2.455465236358909
+med_insulin + pt_riwayat_inap_2+,obat insulin + riwayat inap 2+,readmit_30,2,0.004375116169342732,0.21594918842625266,2.4035172163781886
+pt_riwayat_inap_2+,riwayat inap 2+,readmit_30,1,0.007363349108534336,0.2149415692821369,2.392302402476438
+pt_pulang_lain + pt_riwayat_inap_1 + pt_usia_>60,pulang selain rumah + riwayat inap 1 + usia >60 th,readmit_30,3,0.004418009465120601,0.16035288012454593,1.7847295971977828
+pt_pulang_lain + pt_riwayat_inap_1,pulang selain rumah + riwayat inap 1,readmit_30,2,0.00536166197223374,0.15789473684210525,1.7573704311702234
+pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_1,HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 1,readmit_30,3,0.004718262535565691,0.15759312320916904,1.7540134675958772
+dx_250 + med_insulin + pt_pulang_lain + pt_rawat_4-7,dx 250 diabetes mellitus + obat insulin + pulang selain rumah + rawat 4-7 hari,readmit_30,4,0.004217840751490542,0.15151515151515152,1.6863655652643559
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,5,0.004446604995639181,0.15016900048285853,1.6713828871374297
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,5,0.0040605653336383525,0.14923804519180242,1.661021342896221
+dx_250 + med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,5,0.00509000443230723,0.14790195263813877,1.6461506157644912
+dx_250 + med_insulin + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + pulang selain rumah + usia >60 th,readmit_30,4,0.006476887662458358,0.14779771615008155,1.6449904623254064
+dx_250 + med_insulin + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,5,0.0048612401881585905,0.1476976542137272,1.6438767716999192
+dx_250 + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,4,0.00536166197223374,0.14705882352941177,1.6367665780506984
+med_insulin + pt_riwayat_inap_1 + pt_usia_>60,obat insulin + riwayat inap 1 + usia >60 th,readmit_30,3,0.004360818404083442,0.14698795180722893,1.6359777748805535
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari,readmit_30,4,0.004875537953417881,0.14498299319727892,1.6136625600271937
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari,readmit_30,4,0.005647617277419539,0.1446886446886447,1.610386457378819
+dx_250 + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,4,0.006276718948828298,0.1444078947368421,1.6072617068411001
+pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,4,0.00514719549334439,0.14388489208633093,1.6014406806826975
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,5,0.004317925108305572,0.14360437470280552,1.5983185186328643
+dx_250 + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,5,0.0048612401881585905,0.14321819713563605,1.5940203573939402
+dx_250 + med_insulin + pt_hba1c_tidak + pt_pulang_lain,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,4,0.006848629559199897,0.14298507462686566,1.5914257009035027
+dx_250 + med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah,readmit_30,5,0.00500421784075149,0.14274061990212072,1.588704916705001
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,6,0.0056333195121602495,0.14265025343953658,1.587699136826007
+dx_250 + pt_pulang_lain + pt_rawat_4-7,dx 250 diabetes mellitus + pulang selain rumah + rawat 4-7 hari,readmit_30,3,0.007134584864385697,0.14249000571102227,1.5859155775675697
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,5,0.0041749474557126725,0.14223088163662934,1.583031523320734
+med_insulin + pt_hba1c_tidak + pt_riwayat_inap_1,obat insulin + HbA1c tidak diperiksa + riwayat inap 1,readmit_30,3,0.00536166197223374,0.1422070534698521,1.582766315521153
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari,readmit_30,4,0.009393631775353512,0.14156431803490627,1.575612661947705
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,5,0.007735091005275876,0.1415119016479205,1.5750292668932537
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,5,0.007020202742311377,0.14109195402298852,1.570355244481515
+dx_250 + med_insulin + pt_pulang_lain,dx 250 diabetes mellitus + obat insulin + pulang selain rumah,readmit_30,3,0.009050485409130553,0.140697932873972,1.5659697840767783
+dx_250 + med_insulin + pt_obat_berubah + pt_pulang_lain,dx 250 diabetes mellitus + obat insulin + obat berubah (Ch) + pulang selain rumah,readmit_30,4,0.0067485452023848674,0.1405598570577725,1.5644329984846699
+med_glipizide + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,obat glipizide + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.004689667005047111,0.13993174061433447,1.5574420544728147
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari,readmit_30,5,0.0067342474371255776,0.13992869875222816,1.5574081985088462
+pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14,obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari,readmit_30,3,0.006305314479346878,0.13991116751269037,1.5572130755896048
+pt_rawat_4-7 + pt_riwayat_inap_1,rawat 4-7 hari + riwayat inap 1,readmit_30,2,0.004360818404083442,0.13990825688073394,1.5571806802188752
+med_insulin + pt_riwayat_inap_1,obat insulin + riwayat inap 1,readmit_30,2,0.006205230122531848,0.13972955569864778,1.5551917337872572
+med_insulin + pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,obat insulin + pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,4,0.005433150798530189,0.13944954128440368,1.5520751697919282
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari,readmit_30,4,0.0051757910238629705,0.13896353166986564,1.5466658765948555
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_8-14,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 8-14 hari,readmit_30,4,0.00514719549334439,0.13856812933025403,1.5422650435212122
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,4,0.007677899944238715,0.1384020618556701,1.5404167104149304
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,5,0.011681274216839907,0.13824027072758038,1.5386159730995703
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.01632804792610915,0.13752408477842004,1.530644814367835
+med_glipizide + pt_hba1c_tidak + pt_pulang_lain,obat glipizide + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.0055189373900859295,0.13726884779516357,1.5278040234948338
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,4,0.014841080339142993,0.13715644820295983,1.5265530146026756
+dx_250 + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + pulang selain rumah + usia >60 th,readmit_30,3,0.011666976451580617,0.13700470114170585,1.5248640678790657
+med_glipizide + pt_pulang_lain + pt_usia_>60,obat glipizide + pulang selain rumah + usia >60 th,readmit_30,3,0.00544744856378948,0.13700107874865156,1.5248237505982556
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.009579502723724282,0.13684640522875818,1.5231022323527332
+pt_pulang_lain + pt_rawat_8-14 + pt_usia_>60,pulang selain rumah + rawat 8-14 hari + usia >60 th,readmit_30,3,0.009379334010094222,0.1368377138089278,1.523005496739373
+pt_hba1c_tidak + pt_riwayat_inap_1 + pt_usia_>60,HbA1c tidak diperiksa + riwayat inap 1 + usia >60 th,readmit_30,3,0.007134584864385697,0.1367872807017544,1.5224441756144818
+dx_403 + pt_usia_>60,dx 403 penyakit ginjal kronis hipertensi + usia >60 th,readmit_30,2,0.004289329577786992,0.13654984069185253,1.519801465281486
+med_insulin + pt_pulang_lain + pt_rawat_4-7,obat insulin + pulang selain rumah + rawat 4-7 hari,readmit_30,3,0.011423914442172688,0.13639467395015364,1.5180744574709892
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,5,0.006691354141347707,0.13616526040151294,1.5155210817540128
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari,readmit_30,4,0.008292703850388184,0.1360863444392304,1.5146427460891492
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah,readmit_30,4,0.014340658555067843,0.13603689136036892,1.5140923326918463
+pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,4,0.008349894911425345,0.13594040968342644,1.513018490399193
+med_insulin + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,obat insulin + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,4,0.009121974235427002,0.13591819343843203,1.5127712233095758
+med_insulin + pt_hba1c_tidak + pt_pulang_lain,obat insulin + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.020074062424043124,0.13561286583598955,1.5093729232073432
+dx_250 + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain,dx 250 diabetes mellitus + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah,readmit_30,4,0.006305314479346878,0.1354006754682223,1.5070112417127521
+dx_250 + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.004317925108305572,0.13536530703720304,1.5066175906252415
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_8-14,HbA1c tidak diperiksa + pulang selain rumah + rawat 8-14 hari,readmit_30,3,0.009093378704908422,0.13531914893617022,1.5061038503731192
+dx_250 + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + obat berubah (Ch) + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.0051757910238629705,0.1351250466592012,1.5039434895593873
+dx_250 + pt_obat_berubah + pt_pulang_lain,dx 250 diabetes mellitus + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.008435681502981084,0.13507326007326007,1.5033671041985808
+dx_250 + med_insulin + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.00510430219756652,0.13502269288956126,1.5028042908002552
+med_insulin + pt_pulang_lain + pt_rawat_8-14,obat insulin + pulang selain rumah + rawat 8-14 hari,readmit_30,3,0.006619865315051258,0.1349067599067599,1.5015139552257628
+pt_riwayat_inap_1 + pt_usia_>60,riwayat inap 1 + usia >60 th,readmit_30,2,0.007949557484165225,0.1348859776807375,1.5012826487855604
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,obat insulin + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,4,0.014211978667734233,0.13459715639810427,1.4980680642329425
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari,readmit_30,4,0.008292703850388184,0.13432144511347846,1.4949993941250472
+med_insulin + pt_pulang_lain + pt_usia_>60,obat insulin + pulang selain rumah + usia >60 th,readmit_30,3,0.019602236170486554,0.1342275308400235,1.493954127065895
+pt_obat_berubah + pt_pulang_lain + pt_usia_>60,obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,3,0.017972290930927497,0.13406569965870307,1.4921529439575671
+pt_pulang_lain + pt_rawat_8-14,pulang selain rumah + rawat 8-14 hari,readmit_30,2,0.011309532320098369,0.13393159498814763,1.4906603572670327
+med_glipizide + pt_pulang_lain,obat glipizide + pulang selain rumah,readmit_30,2,0.006534078723495517,0.1338997949018459,1.4903064219016555
+dx_428 + med_insulin + pt_pulang_lain,dx 428 gagal jantung + obat insulin + pulang selain rumah,readmit_30,3,0.004675369239787821,0.13385182153090464,1.4897724776723427
+dx_403 + pt_hba1c_tidak,dx 403 penyakit ginjal kronis hipertensi + HbA1c tidak diperiksa,readmit_30,2,0.005047111136529361,0.1334593572778828,1.4854043455398473
+dx_428 + med_insulin + pt_pulang_lain + pt_usia_>60,dx 428 gagal jantung + obat insulin + pulang selain rumah + usia >60 th,readmit_30,4,0.004160649690453382,0.13336388634280477,1.4843417528170129
+med_insulin + pt_obat_berubah + pt_riwayat_inap_1,obat insulin + obat berubah (Ch) + riwayat inap 1,readmit_30,3,0.004017672037860482,0.1329862754377662,1.4801389386366655
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,5,0.004503796056676342,0.13291139240506328,1.4793054895293651
+dx_403,dx 403 penyakit ginjal kronis hipertensi,readmit_30,1,0.005976465878383208,0.13290937996820348,1.4792830910814958
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.017929397635149627,0.13272650296359018,1.4772476676919892
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,4,0.014598018329735063,0.13239107883817428,1.4735143929059114
+dx_250 + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,dx 250 diabetes mellitus + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,4,0.005819190460531019,0.13214285714285715,1.4707516822769846
+med_metformin + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,obat metformin + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.005947870347864629,0.13210543029533184,1.4703351209875564
+pt_hba1c_tidak + pt_obat_berubah + pt_rawat_8-14 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + rawat 8-14 hari + usia >60 th,readmit_30,4,0.00537595973749303,0.13188354963170817,1.467865586376719
+pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7,obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari,readmit_30,3,0.01019430662987375,0.13186609950064732,1.4676713661958583
+med_insulin + pt_obat_berubah + pt_pulang_lain,obat insulin + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.017829313278334598,0.1317207140593641,1.4660532243835114
+med_insulin + pt_pulang_lain,obat insulin + pulang selain rumah,readmit_30,2,0.024606454011238045,0.13166551908805754,1.465438903650196
+med_metformin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,obat metformin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,5,0.004646773709269241,0.13131313131313133,1.4615168232291085
+med_insulin + pt_hba1c_tidak + pt_rawat_8-14 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + rawat 8-14 hari + usia >60 th,readmit_30,4,0.0059621681131239185,0.13129722921914358,1.4613398327205793
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,7,0.004503796056676342,0.13119533527696792,1.4602057518469784
+med_metformin + pt_pulang_lain + pt_usia_>60,obat metformin + pulang selain rumah + usia >60 th,readmit_30,3,0.007263264751719306,0.13113061435209086,1.4594854071291512
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,6,0.005661915042678829,0.13108242303872888,1.4589490371979212
+dx_428 + pt_hba1c_tidak + pt_pulang_lain,dx 428 gagal jantung + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.007091691568607826,0.13090525204539458,1.4569771217865917
+dx_250 + med_insulin + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + obat insulin + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,5,0.00549034185956735,0.1307901907356948,1.455696487944817
+dx_250 + pt_hba1c_tidak + pt_pulang_lain,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.012453353540841566,0.13054556354916066,1.4529737842444057
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,5,0.007391944639052916,0.1304896516910651,1.4523514845520027
+med_metformin + pt_pulang_lain + pt_rawat_4-7,obat metformin + pulang selain rumah + rawat 4-7 hari,readmit_30,3,0.004446604995639181,0.13039832285115305,1.4513349934010973
+pt_hba1c_tidak + pt_obat_berubah + pt_riwayat_inap_1,HbA1c tidak diperiksa + obat berubah (Ch) + riwayat inap 1,readmit_30,3,0.004160649690453382,0.1303179579041648,1.4504405305180126
+pt_pulang_lain + pt_rawat_4-7 + pt_usia_>60,pulang selain rumah + rawat 4-7 hari + usia >60 th,readmit_30,3,0.017143020545888676,0.13031192261710683,1.4503733576962234
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_8-14 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 8-14 hari + usia >60 th,readmit_30,5,0.004346520638824152,0.13030432918988427,1.4502888427545664
+dx_250 + pt_pulang_lain,dx 250 diabetes mellitus + pulang selain rumah,readmit_30,2,0.01575613731573755,0.13029084890044929,1.4501388069615408
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7,HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari,readmit_30,3,0.017257402667963,0.13026116986833586,1.4498084789562822
+pt_hba1c_tidak + pt_riwayat_inap_1,HbA1c tidak diperiksa + riwayat inap 1,readmit_30,2,0.009422227305872092,0.13023715415019763,1.4495411837076657
+dx_428 + pt_pulang_lain,dx 428 gagal jantung + pulang selain rumah,readmit_30,2,0.008492872564018244,0.13000656598818122,1.4469747345288642
+dx_250 + med_insulin + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + obat insulin + pulang selain rumah + riwayat inap 0,readmit_30,4,0.0071917759254228565,0.1298399586990191,1.445120393279455
+dx_250 + med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,5,0.00524727985015942,0.12968197879858656,1.4433620749764389
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,6,0.0060765502351982385,0.12957317073170732,1.4421510398068653
+pt_obat_berubah + pt_rawat_8-14 + pt_usia_>60,obat berubah (Ch) + rawat 8-14 hari + usia >60 th,readmit_30,3,0.007063096038089247,0.1292517006802721,1.4385730740418383
+pt_obat_berubah + pt_pulang_lain,obat berubah (Ch) + pulang selain rumah,readmit_30,2,0.022147238386640167,0.1291694462975317,1.4376575817147776
+pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,3,0.03169814557984587,0.12900034912137787,1.4357755279914528
+pt_riwayat_inap_1,riwayat inap 1,readmit_30,1,0.01068043064868961,0.12890422778257118,1.434705696266838
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,6,0.00534736420697445,0.1287435456110155,1.4329173016518197
+pt_obat_berubah + pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0,obat berubah (Ch) + pulang selain rumah + rawat 8-14 hari + riwayat inap 0,readmit_30,4,0.004875537953417881,0.12858220211161386,1.4311215464494564
+pt_pulang_lain + pt_usia_>60,pulang selain rumah + usia >60 th,readmit_30,2,0.03747444274459902,0.12854340362923,1.4306897188465906
+dx_250 + pt_rawat_8-14,dx 250 diabetes mellitus + rawat 8-14 hari,readmit_30,2,0.00510430219756652,0.12837108953613807,1.4287718607967907
+pt_pulang_lain + pt_rawat_4-7,pulang selain rumah + rawat 4-7 hari,readmit_30,2,0.020660270799674012,0.12828480113636365,1.4278114698087858
+med_insulin + pt_obat_berubah + pt_rawat_8-14 + pt_usia_>60,obat insulin + obat berubah (Ch) + rawat 8-14 hari + usia >60 th,readmit_30,4,0.005776297164753149,0.12809131261889664,1.4256579401461251
+med_metformin + pt_obat_berubah + pt_pulang_lain + pt_usia_>60,obat metformin + obat berubah (Ch) + pulang selain rumah + usia >60 th,readmit_30,4,0.0056333195121602495,0.12808842652795838,1.42562581791724
+dx_428 + med_insulin + pt_hba1c_tidak + pt_usia_>60,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa + usia >60 th,readmit_30,4,0.0067342474371255776,0.12795436022819887,1.4241336582941528
+med_insulin + pt_rawat_8-14 + pt_usia_>60,obat insulin + rawat 8-14 hari + usia >60 th,readmit_30,3,0.007663602178979425,0.12795416567199808,1.4241314928811613
+med_glyburide + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,obat glyburide + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.004160649690453382,0.12774363476733977,1.421788281232099
+dx_428 + pt_pulang_lain + pt_usia_>60,dx 428 gagal jantung + pulang selain rumah + usia >60 th,readmit_30,3,0.007492028995867946,0.12743190661478598,1.4183187429256439
+dx_250 + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.009493716132168543,0.12725182062092755,1.4163143835213707
+pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,pulang selain rumah + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.007234669221200726,0.126912465512917,1.4125373568489699
+med_glipizide + pt_obat_berubah + pt_pulang_lain,obat glipizide + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.004546689352454211,0.12689545091779728,1.412347984188679
+dx_428 + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.006248123418309718,0.12688734030197446,1.412257712931317
+med_metformin + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat metformin + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.006205230122531848,0.12686349020754165,1.4119922610766502
+med_insulin + med_metformin + pt_obat_berubah + pt_pulang_lain,obat insulin + obat metformin + obat berubah (Ch) + pulang selain rumah,readmit_30,4,0.004703964770306401,0.12663587374903773,1.4094588869957747
+med_insulin + med_metformin + pt_pulang_lain,obat insulin + obat metformin + pulang selain rumah,readmit_30,3,0.004703964770306401,0.12663587374903773,1.4094588869957747
+med_glyburide + pt_pulang_lain + pt_usia_>60,obat glyburide + pulang selain rumah + usia >60 th,readmit_30,3,0.0049613245449736205,0.12645772594752186,1.4074760996969489
+dx_250 + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,4,0.0069773094465335065,0.12642487046632125,1.4071104177729112
+med_metformin + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat metformin + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.0049613245449736205,0.12641165755919853,1.4069633579484253
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.0057334038689752795,0.12637882130475891,1.4065978900184823
+pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.006791438498162737,0.12632978723404256,1.406052140187169
+med_insulin + pt_pulang_lain + pt_rawat_1-3 + pt_usia_>60,obat insulin + pulang selain rumah + rawat 1-3 hari + usia >60 th,readmit_30,4,0.005047111136529361,0.1262969588550984,1.4056867599115908
+med_insulin + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,obat insulin + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,4,0.009136272000686292,0.1261101243339254,1.4036072893123928
+pt_hba1c_diperiksa + pt_pulang_lain + pt_usia_>60,HbA1c diperiksa + pulang selain rumah + usia >60 th,readmit_30,3,0.005776297164753149,0.12609238451935081,1.4034098449503365
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.007663602178979425,0.12605832549388524,1.403030767563308
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,5,0.006648460845569837,0.12605042016806722,1.4029427811863127
+med_insulin + pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + pulang selain rumah + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.004089160864156932,0.12588028169014084,1.4010491377610026
+dx_427 + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,dx 427 aritmia jantung + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th,readmit_30,4,0.004232138516749832,0.12585034013605442,1.4007158878828425
+pt_hba1c_tidak + pt_pulang_lain,HbA1c tidak diperiksa + pulang selain rumah,readmit_30,2,0.03817503324230423,0.12580098002261592,1.400166509191881
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,6,0.009150569765945582,0.12573673870333987,1.3994515024904988
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari + usia >60 th,readmit_30,5,0.004275031812527702,0.1257359125315391,1.3994423071878384
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.012682117784990206,0.12556625141562855,1.3975539768078415
+pt_hba1c_tidak + pt_obat_berubah + pt_rawat_8-14,HbA1c tidak diperiksa + obat berubah (Ch) + rawat 8-14 hari,readmit_30,3,0.006820034028681317,0.12552631578947368,1.3971094927803276
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.011695571982099197,0.1254793680012272,1.3965869632994639
+med_insulin + pt_hba1c_tidak + pt_rawat_8-14,obat insulin + HbA1c tidak diperiksa + rawat 8-14 hari,readmit_30,3,0.0076350066484608455,0.12544045102184637,1.396153816823513
+med_glyburide + pt_hba1c_tidak + pt_pulang_lain,obat glyburide + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.004818346892380721,0.1253720238095238,1.3953922210792338
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_8-14,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 8-14 hari,readmit_30,4,0.00561902174690096,0.125,1.3912515913430936
+med_glyburide + pt_obat_berubah + pt_pulang_lain,obat glyburide + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.004203542986231252,0.125,1.3912515913430936
+pt_pulang_lain,pulang selain rumah,readmit_30,1,0.045824337656024366,0.12494639585201357,1.3906549764935838
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,6,0.00539025750275232,0.12487578668433257,1.389869095558387
+dx_428 + med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,5,0.004560987117713501,0.12475557293703558,1.388531115020561
+dx_250 + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,5,0.005047111136529361,0.12460289445817155,1.3868318016070935
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,5,0.01123804349380192,0.12456418383518225,1.3864009518804077
+med_insulin + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.007248966986460016,0.12444771723122239,1.3851046770956277
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,4,0.01558456413262607,0.12441502111631092,1.3847407689204172
+pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0,pulang selain rumah + rawat 8-14 hari + riwayat inap 0,readmit_30,3,0.008721636808166884,0.12441362431164593,1.3847252224667135
+med_metformin + pt_hba1c_tidak + pt_pulang_lain,obat metformin + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.007406242404312206,0.12439961575408261,1.3845693070426943
+dx_428 + med_insulin + pt_hba1c_tidak,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa,readmit_30,3,0.007949557484165225,0.1243847874720358,1.3844042680747384
+med_glipizide + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat glipizide + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.004260734047268412,0.12437395659432388,1.3842837202679195
+dx_428 + med_insulin + pt_usia_>60,dx 428 gagal jantung + obat insulin + usia >60 th,readmit_30,3,0.008063939606239546,0.12436604189636163,1.3841956295788398
+pt_obat_berubah + pt_riwayat_inap_1,obat berubah (Ch) + riwayat inap 1,readmit_30,2,0.004718262535565691,0.12434061793519216,1.3839126605673575
+med_glipizide + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,obat glipizide + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,4,0.004289329577786992,0.12432656444260257,1.383756245015924
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari,readmit_30,4,0.005533235155345219,0.12427745664739884,1.3832096746301277
+med_glyburide + pt_pulang_lain,obat glyburide + pulang selain rumah,readmit_30,2,0.005819190460531019,0.12412320829521195,1.3814928885065911
+pt_hba1c_tidak + pt_rawat_8-14 + pt_usia_>60,HbA1c tidak diperiksa + rawat 8-14 hari + usia >60 th,readmit_30,3,0.010108520038318011,0.12407862407862408,1.3809966656083779
+dx_276 + pt_hba1c_tidak + pt_pulang_lain,"dx 276 gangguan cairan, elektrolit, dan asam-basa + HbA1c tidak diperiksa + pulang selain rumah",readmit_30,3,0.0048469424228993006,0.12403951701427003,1.3805614034842553
+pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat berubah (Ch) + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.014469338442401452,0.1240044112241147,1.3801706755929035
+dx_427 + pt_hba1c_tidak + pt_pulang_lain,dx 427 aritmia jantung + HbA1c tidak diperiksa + pulang selain rumah,readmit_30,3,0.004446604995639181,0.12395376644081307,1.3796069985100106
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,5,0.006691354141347707,0.12387506617257808,1.3787310635226422
+med_insulin + pt_pulang_lain + pt_usia_31-60,obat insulin + pulang selain rumah + usia 31-60 th,readmit_30,3,0.004775453596602851,0.12374953686550574,1.3773339207368456
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + obat berubah (Ch) + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.011381021146394818,0.1236985236985237,1.3767661435388998
+dx_428 + med_insulin + pt_obat_berubah + pt_usia_>60,dx 428 gagal jantung + obat insulin + obat berubah (Ch) + usia >60 th,readmit_30,4,0.005676212807938119,0.12367601246105919,1.376515593179335
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0,HbA1c tidak diperiksa + pulang selain rumah + rawat 8-14 hari + riwayat inap 0,readmit_30,4,0.006762842967644157,0.12366013071895425,1.3763388291875205
+med_metformin + pt_pulang_lain,obat metformin + pulang selain rumah,readmit_30,2,0.009279249653279193,0.12359550561797752,1.375619550990924
+med_metformin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain,obat metformin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah,readmit_30,4,0.005804892695271729,0.12351688469729237,1.3747444991427953
+med_metformin + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat metformin + obat berubah (Ch) + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.004789751361862141,0.12334315169366716,1.3728108486006962
+dx_428 + med_insulin + pt_rawat_4-7,dx 428 gagal jantung + obat insulin + rawat 4-7 hari,readmit_30,3,0.004232138516749832,0.12333333333333334,1.3727015701251857
+pt_rawat_8-14 + pt_usia_>60,rawat 8-14 hari + usia >60 th,readmit_30,2,0.012682117784990206,0.12316023326853652,1.3707749642003044
+med_insulin + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.015455884245292461,0.12302264709229543,1.3692436283071665
+pt_obat_berubah + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,obat berubah (Ch) + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,4,0.008307001615647474,0.12280701754385964,1.3668436686879515
+med_insulin + pt_pulang_lain + pt_rawat_8-14 + pt_riwayat_inap_0,obat insulin + pulang selain rumah + rawat 8-14 hari + riwayat inap 0,readmit_30,4,0.0049899200754922,0.1224991224991225,1.3634167929202938
+dx_427 + pt_pulang_lain + pt_usia_>60,dx 427 aritmia jantung + pulang selain rumah + usia >60 th,readmit_30,3,0.004889835718677171,0.12249283667621777,1.363346831631341
+pt_obat_berubah + pt_rawat_8-14,obat berubah (Ch) + rawat 8-14 hari,readmit_30,2,0.009236356357501323,0.12214029117035356,1.3594229956629056
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,4,0.014169085371956363,0.12195422101895151,1.357352032508989
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,obat insulin + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,4,0.014326360789808553,0.12185333819773805,1.35622920542457
+dx_428 + med_insulin + pt_hba1c_tidak + pt_obat_berubah,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa + obat berubah (Ch),readmit_30,4,0.0054045552680116096,0.12181759587495972,1.3558313929170205
+med_insulin + med_metformin + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,obat insulin + obat metformin + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,5,0.0040605653336383525,0.12157534246575342,1.3531351093884882
+med_insulin + med_metformin + pt_pulang_lain + pt_riwayat_inap_0,obat insulin + obat metformin + pulang selain rumah + riwayat inap 0,readmit_30,4,0.0040605653336383525,0.12157534246575342,1.3531351093884882
+pt_hba1c_diperiksa + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,HbA1c diperiksa + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.005018515606010781,0.12145328719723184,1.3517766326959884
+pt_obat_berubah + pt_pulang_lain + pt_rawat_1-3 + pt_usia_>60,obat berubah (Ch) + pulang selain rumah + rawat 1-3 hari + usia >60 th,readmit_30,4,0.004475200526157762,0.12141194724592708,1.3513165185116782
+med_insulin + pt_pulang_lain + pt_rawat_1-3,obat insulin + pulang selain rumah + rawat 1-3 hari,readmit_30,3,0.006562674254014097,0.12139645596403068,1.3511441003469555
+med_insulin + pt_pulang_lain + pt_riwayat_inap_0,obat insulin + pulang selain rumah + riwayat inap 0,readmit_30,3,0.01947355628315294,0.1213903743315508,1.351076411700031
+med_insulin + pt_obat_berubah + pt_rawat_8-14,obat insulin + obat berubah (Ch) + rawat 8-14 hari,readmit_30,3,0.007692197709498005,0.12136250845928265,1.3507662641869331
+med_metformin + pt_obat_berubah + pt_pulang_lain,obat metformin + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.007277562516978597,0.12127710269239933,1.3498156969142427
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.011523998798987719,0.12105737458696306,1.3473701203034345
+dx_276 + pt_hba1c_tidak + pt_pulang_lain + pt_usia_>60,"dx 276 gangguan cairan, elektrolit, dan asam-basa + HbA1c tidak diperiksa + pulang selain rumah + usia >60 th",readmit_30,4,0.004103458629416222,0.12094395280235988,1.3461077343968575
+med_glipizide + pt_pulang_lain + pt_riwayat_inap_0,obat glipizide + pulang selain rumah + riwayat inap 0,readmit_30,3,0.00510430219756652,0.12089400609549611,1.3455518269136049
+pt_hba1c_diperiksa + pt_pulang_lain,HbA1c diperiksa + pulang selain rumah,readmit_30,2,0.007649304413720135,0.12084933363451547,1.3450546218541766
+med_insulin + pt_rawat_8-14,obat insulin + rawat 8-14 hari,readmit_30,2,0.010094222273058721,0.1206219032974543,1.3425233193073283
+med_glyburide + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,obat glyburide + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.0041749474557126725,0.12061131763733994,1.342405500775492
+dx_250 + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + pulang selain rumah + riwayat inap 0,readmit_30,3,0.012825095437583105,0.12053211502284332,1.3415239746678365
+dx_428 + med_insulin,dx 428 gagal jantung + obat insulin,readmit_30,2,0.009622396019502152,0.12017857142857143,1.3375890299627171
+dx_427 + pt_pulang_lain,dx 427 aritmia jantung + pulang selain rumah,readmit_30,2,0.005161493258603681,0.12017310252996005,1.3375281610515493
+dx_276 + pt_pulang_lain,"dx 276 gangguan cairan, elektrolit, dan asam-basa + pulang selain rumah",readmit_30,2,0.0057334038689752795,0.1201318154583583,1.3370686354190067
+pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,3,0.017915099869890337,0.11993873839379726,1.3349196852324274
+med_insulin + pt_obat_berubah + pt_pulang_lain + pt_rawat_1-3,obat insulin + obat berubah (Ch) + pulang selain rumah + rawat 1-3 hari,readmit_30,4,0.004360818404083442,0.11988993710691824,1.3343765262881873
+pt_pulang_lain + pt_rawat_1-3 + pt_usia_>60,pulang selain rumah + rawat 1-3 hari + usia >60 th,readmit_30,3,0.01095208818861612,0.11978107896794371,1.3331649338155556
+pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,pulang selain rumah + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.013711556883659085,0.11974029217130729,1.3327109762497458
+dx_250 + pt_rawat_8-14 + pt_riwayat_inap_0,dx 250 diabetes mellitus + rawat 8-14 hari + riwayat inap 0,readmit_30,3,0.004017672037860482,0.11957446808510638,1.3308653520592657
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,4,0.009922649089947241,0.11955211024978467,1.330616509067503
+pt_hba1c_tidak + pt_rawat_8-14,HbA1c tidak diperiksa + rawat 8-14 hari,readmit_30,2,0.012796499907064525,0.11944481516081676,1.3294223133613439
+med_metformin + pt_pulang_lain + pt_riwayat_inap_0,obat metformin + pulang selain rumah + riwayat inap 0,readmit_30,3,0.008006748545202384,0.11935208866155157,1.328390266244045
+dx_250 + pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,4,0.004589582648232081,0.11933085501858737,1.3281539355275331
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,5,0.008836018930241203,0.11921296296296297,1.32684179544758
+dx_428 + med_insulin + pt_obat_berubah,dx 428 gagal jantung + obat insulin + obat berubah (Ch),readmit_30,3,0.0067485452023848674,0.11916182782125725,1.3262726606694069
+dx_276 + pt_pulang_lain + pt_usia_>60,"dx 276 gangguan cairan, elektrolit, dan asam-basa + pulang selain rumah + usia >60 th",readmit_30,3,0.004804049127121431,0.11910669975186104,1.3256590845552056
+dx_428 + pt_pulang_lain + pt_riwayat_inap_0,dx 428 gagal jantung + pulang selain rumah + riwayat inap 0,readmit_30,3,0.006433994366680488,0.11895321173671689,1.3239507609926344
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,HbA1c tidak diperiksa + pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,4,0.013611472526844054,0.11892567145534041,1.3236442373103061
+pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,3,0.030011009279249653,0.11889656735017559,1.3233203082493048
+pt_obat_berubah + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,obat berubah (Ch) + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.00549034185956735,0.11884865366759517,1.3227870283522078
+med_metformin + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,obat metformin + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,4,0.006233825653050428,0.11883346961024803,1.3226180296006298
+med_insulin + pt_hba1c_tidak + pt_rawat_4-7 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + rawat 4-7 hari + usia >60 th,readmit_30,4,0.012496246836619436,0.11876613670335644,1.3218686134897282
+dx_250 + med_insulin + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + rawat 4-7 hari + usia >60 th,readmit_30,4,0.0048469424228993006,0.11869747899159663,1.3211044522837778
+dx_428 + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,dx 428 gagal jantung + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,4,0.00530447091119658,0.11868202175303903,1.3209324130218496
+pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.024992493673238872,0.11839609861826063,1.3177500848917514
+med_insulin + pt_obat_berubah + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + obat berubah (Ch) + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.004503796056676342,0.11819887429643527,1.3155549756790228
+pt_pulang_lain + pt_rawat_4-7 + pt_riwayat_inap_0,pulang selain rumah + rawat 4-7 hari + riwayat inap 0,readmit_30,3,0.016571109935517078,0.11800040724903278,1.3133460349147996
+med_insulin + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + pulang selain rumah + rawat 1-3 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.004117756394675512,0.11798443260958623,1.3131682369743904
+dx_428 + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.00536166197223374,0.1179245283018868,1.3125015012670693
+pt_rawat_8-14,rawat 8-14 hari,readmit_30,1,0.01645672781344276,0.11786994367639529,1.311893973690446
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari + usia >60 th,readmit_30,4,0.009422227305872092,0.11780479084733643,1.3111688218735769
+med_metformin + pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,obat metformin + HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,5,0.004875537953417881,0.1175456739055498,1.3082848470127402
+pt_hba1c_tidak + pt_obat_berubah + pt_pulang_lain + pt_rawat_1-3,HbA1c tidak diperiksa + obat berubah (Ch) + pulang selain rumah + rawat 1-3 hari,readmit_30,4,0.004761155831343561,0.11750176429075512,1.3077961324410732
+dx_250 + pt_hba1c_tidak + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + rawat 4-7 hari + usia >60 th,readmit_30,4,0.006834331793940607,0.11738703339882121,1.306519176153239
+med_glyburide + pt_pulang_lain + pt_riwayat_inap_0,obat glyburide + pulang selain rumah + riwayat inap 0,readmit_30,3,0.004889835718677171,0.11720356408498972,1.3044771603545935
+med_insulin + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari + riwayat inap 0,readmit_30,5,0.004489498291417052,0.11664190193164933,1.2982258534375375
+med_insulin + pt_hba1c_diperiksa + pt_pulang_lain,obat insulin + HbA1c diperiksa + pulang selain rumah,readmit_30,3,0.004532391587194921,0.1166298749080206,1.2980919925114367
+med_metformin + pt_obat_berubah + pt_pulang_lain + pt_riwayat_inap_0,obat metformin + obat berubah (Ch) + pulang selain rumah + riwayat inap 0,readmit_30,4,0.006248123418309718,0.11647121535181236,1.2963261096309848
+dx_428 + pt_obat_berubah + pt_usia_>60,dx 428 gagal jantung + obat berubah (Ch) + usia >60 th,readmit_30,3,0.006576972019273388,0.11633788568538189,1.2948421487462276
+med_insulin + pt_hba1c_tidak + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.0043036273430462815,0.11612654320987655,1.292489904303306
+pt_hba1c_diperiksa + pt_obat_berubah + pt_pulang_lain,HbA1c diperiksa + obat berubah (Ch) + pulang selain rumah,readmit_30,3,0.004217840751490542,0.11595911949685535,1.2906264762459516
+dx_428 + pt_hba1c_tidak + pt_obat_berubah,dx 428 gagal jantung + HbA1c tidak diperiksa + obat berubah (Ch),readmit_30,3,0.006362505540384038,0.11594580510682648,1.290478286915428
+dx_428 + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,4,0.0056333195121602495,0.11578019394651778,1.288635032592839
+med_insulin + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.005790594930012439,0.11571428571428571,1.2879014731290352
+med_insulin + pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,obat insulin + obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,4,0.010837706066541799,0.11567221120097665,1.2874331832602655
+pt_hba1c_diperiksa + pt_pulang_lain + pt_riwayat_inap_0,HbA1c diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,3,0.0066341630803105475,0.11550908638287279,1.285617601958069
+pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,4,0.010852003831801089,0.11545482202616368,1.285013638977071
+med_insulin + pt_rawat_4-7 + pt_usia_>60,obat insulin + rawat 4-7 hari + usia >60 th,readmit_30,3,0.015055546818032341,0.11535933391761613,1.2839508551133019
+pt_pulang_lain + pt_riwayat_inap_0,pulang selain rumah + riwayat inap 0,readmit_30,2,0.03668806565533807,0.11531029524109108,1.2834050540192794
+pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0,HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0,readmit_30,3,0.030053902575027523,0.11526650581267822,1.2829176771235722
+pt_obat_berubah + pt_pulang_lain + pt_rawat_1-3,obat berubah (Ch) + pulang selain rumah + rawat 1-3 hari,readmit_30,3,0.005647617277419539,0.11505971453539178,1.280616087574767
+pt_rawat_1-3 + pt_riwayat_inap_1,rawat 1-3 hari + riwayat inap 1,readmit_30,2,0.004132054159934802,0.11459159397303727,1.2754058997562379
+dx_428 + pt_rawat_4-7 + pt_usia_>60,dx 428 gagal jantung + rawat 4-7 hari + usia >60 th,readmit_30,3,0.005976465878383208,0.1144578313253012,1.2739171197840373
+dx_403 + pt_riwayat_inap_0,dx 403 penyakit ginjal kronis hipertensi + riwayat inap 0,readmit_30,2,0.0040605653336383525,0.11437776882803061,1.2730260231701604
+pt_pulang_lain + pt_rawat_1-3,pulang selain rumah + rawat 1-3 hari,readmit_30,2,0.013854534536251984,0.11425539441103644,1.271663994351098
+dx_428 + pt_hba1c_tidak + pt_rawat_4-7 + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + rawat 4-7 hari + usia >60 th,readmit_30,4,0.004932729014455041,0.114162806088683,1.2706334851445857
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3,HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari,readmit_30,3,0.011824251869432808,0.11394323505097823,1.268189656699629
+pt_hba1c_tidak + pt_obat_berubah + pt_rawat_8-14 + pt_riwayat_inap_0,HbA1c tidak diperiksa + obat berubah (Ch) + rawat 8-14 hari + riwayat inap 0,readmit_30,4,0.00511859996282581,0.11383147853736089,1.2669458052803242
+dx_250 + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + rawat 4-7 hari + usia >60 th,readmit_30,3,0.008307001615647474,0.11378770074422248,1.2664585578853698
+pt_obat_berubah + pt_rawat_8-14 + pt_riwayat_inap_0,obat berubah (Ch) + rawat 8-14 hari + riwayat inap 0,readmit_30,3,0.0072918602822378865,0.11343416370106761,1.2625236860942664
+dx_428 + pt_hba1c_tidak + pt_rawat_4-7,dx 428 gagal jantung + HbA1c tidak diperiksa + rawat 4-7 hari,readmit_30,3,0.005719106103715989,0.11331444759206799,1.2611912442770252
+pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,3,0.00973677814157647,0.11329229745466644,1.2609447129657583
+dx_428 + pt_obat_berubah,dx 428 gagal jantung + obat berubah (Ch),readmit_30,2,0.007863770892609485,0.11328527291452112,1.2608665297445132
+dx_276 + pt_pulang_lain + pt_riwayat_inap_0,"dx 276 gangguan cairan, elektrolit, dan asam-basa + pulang selain rumah + riwayat inap 0",readmit_30,3,0.004718262535565691,0.11324639670555937,1.260433837043846
+med_insulin + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0,obat insulin + pulang selain rumah + rawat 1-3 hari + riwayat inap 0,readmit_30,4,0.00534736420697445,0.11319612590799032,1.2598743224269175
+dx_428 + pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0 + usia >60 th,readmit_30,5,0.004589582648232081,0.11314769122312301,1.259335243767735
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_8-14 + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 8-14 hari + riwayat inap 0,readmit_30,5,0.004189245220971962,0.11282248748556026,1.2557157220285757
+pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,3,0.013268326160621095,0.11255306246209824,1.2527170180874623
+dx_428 + med_insulin + pt_hba1c_tidak + pt_pulang_rumah,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa + pulang ke rumah,readmit_30,4,0.004031969803119773,0.11248504188272836,1.2519599481731227
+med_insulin + pt_obat_berubah + pt_rawat_8-14 + pt_riwayat_inap_0,obat insulin + obat berubah (Ch) + rawat 8-14 hari + riwayat inap 0,readmit_30,4,0.006047954704679659,0.11244019138755981,1.2514607615909168
+pt_obat_berubah + pt_pulang_lain + pt_usia_31-60,obat berubah (Ch) + pulang selain rumah + usia 31-60 th,readmit_30,3,0.0040605653336383525,0.11243072050673,1.2513553505667097
+dx_496 + pt_hba1c_tidak + pt_usia_>60,dx 496 obstruksi saluran napas kronis (PPOK) + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.004146351925194092,0.11205564142194745,1.2471807155780437
+pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0 + pt_usia_>60,pulang selain rumah + rawat 1-3 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.009064783174389843,0.1120537292329445,1.2471594328900972
+pt_hba1c_tidak + pt_pulang_lain + pt_usia_31-60,HbA1c tidak diperiksa + pulang selain rumah + usia 31-60 th,readmit_30,3,0.006233825653050428,0.11188093405183475,1.2452362203245344
+dx_428 + pt_rawat_4-7,dx 428 gagal jantung + rawat 4-7 hari,readmit_30,2,0.0069773094465335065,0.11187528656579551,1.245173363733021
+pt_hba1c_tidak + pt_rawat_8-14 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + rawat 8-14 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.007449135700090076,0.11180257510729613,1.2443640842742518
+dx_250 + pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3,dx 250 diabetes mellitus + HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari,readmit_30,4,0.004446604995639181,0.11166965888689408,1.2428847250490545
+med_insulin + pt_hba1c_tidak + pt_rawat_8-14 + pt_riwayat_inap_0,obat insulin + HbA1c tidak diperiksa + rawat 8-14 hari + riwayat inap 0,readmit_30,4,0.005547532920604509,0.11165467625899281,1.2427179682097733
+pt_pulang_lain + pt_usia_31-60,pulang selain rumah + usia 31-60 th,readmit_30,2,0.008049641840980254,0.11161776367961936,1.2423071307314222
+dx_428 + pt_usia_>60,dx 428 gagal jantung + usia >60 th,readmit_30,2,0.013840236770992694,0.11161074599331258,1.2422290237934874
+dx_428 + pt_hba1c_tidak + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.011581189860024878,0.11141678129298486,1.240070194209525
+dx_250 + med_insulin + pt_hba1c_tidak + pt_rawat_4-7,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + rawat 4-7 hari,readmit_30,4,0.005933572582605339,0.11114086770219604,1.2369992724314598
+dx_250 + pt_pulang_lain + pt_rawat_1-3,dx 250 diabetes mellitus + pulang selain rumah + rawat 1-3 hari,readmit_30,3,0.00537595973749303,0.11101269560082669,1.2355727153114926
+pt_hba1c_tidak + pt_pulang_rumah + pt_riwayat_inap_1,HbA1c tidak diperiksa + pulang ke rumah + riwayat inap 1,readmit_30,3,0.004703964770306401,0.11092380310182064,1.2345833406658875
+dx_428 + pt_hba1c_tidak,dx 428 gagal jantung + HbA1c tidak diperiksa,readmit_30,2,0.013682961353140503,0.11066142460684551,1.2316630646765407
+dx_427 + pt_pulang_lain + pt_riwayat_inap_0,dx 427 aritmia jantung + pulang selain rumah + riwayat inap 0,readmit_30,3,0.004117756394675512,0.11051419800460476,1.2300244307192967
+med_insulin + pt_hba1c_tidak + pt_rawat_4-7,obat insulin + HbA1c tidak diperiksa + rawat 4-7 hari,readmit_30,3,0.0163995367524056,0.11034151034151034,1.2281024148306134
+dx_496 + pt_usia_>60,dx 496 obstruksi saluran napas kronis (PPOK) + usia >60 th,readmit_30,2,0.004818346892380721,0.11027486910994765,1.227360697074928
+med_metformin + pt_hba1c_tidak + pt_rawat_4-7 + pt_usia_>60,obat metformin + HbA1c tidak diperiksa + rawat 4-7 hari + usia >60 th,readmit_30,4,0.004432307230379891,0.11024182076813656,1.2269928686098406
+pt_hba1c_tidak + pt_rawat_4-7 + pt_usia_>60,HbA1c tidak diperiksa + rawat 4-7 hari + usia >60 th,readmit_30,3,0.02290501994538254,0.1100123609394314,1.2244389777951576
+med_insulin + pt_rawat_8-14 + pt_riwayat_inap_0,obat insulin + rawat 8-14 hari + riwayat inap 0,readmit_30,3,0.007720793240016586,0.10984540276647681,1.2225807312046713
+dx_428,dx 428 gagal jantung,readmit_30,1,0.01645672781344276,0.10980728868536539,1.2221565209966805
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.019802404884116612,0.10969428164105813,1.2208987511548768
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.007735091005275876,0.10966957226839652,1.2206237355225844
+dx_428 + med_insulin + pt_pulang_rumah,dx 428 gagal jantung + obat insulin + pulang ke rumah,readmit_30,3,0.004947026779714331,0.10959771935381692,1.2198240116685723
+dx_250 + med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,5,0.006562674254014097,0.10957269037956553,1.219545438866517
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,6,0.007048798272829957,0.10955555555555556,1.2193547280571468
+dx_428 + med_insulin + pt_hba1c_tidak + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa + riwayat inap 0 + usia >60 th,readmit_30,5,0.004703964770306401,0.10926602457655264,1.2161322445748994
+med_insulin + pt_hba1c_tidak + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.028667019344876397,0.1091572299651568,1.2149213591650272
+pt_rawat_8-14 + pt_riwayat_inap_0,rawat 8-14 hari + riwayat inap 0,readmit_30,2,0.012739308846027366,0.10883107365335287,1.2112912352624368
+med_insulin + pt_hba1c_tidak + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.009836862498391502,0.10882632078456185,1.2112383357722851
+pt_pulang_rumah + pt_riwayat_inap_1,pulang ke rumah + riwayat inap 1,readmit_30,2,0.00531876867645587,0.10877192982456141,1.2106329636950428
+dx_428 + med_insulin + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + obat insulin + riwayat inap 0 + usia >60 th,readmit_30,4,0.005804892695271729,0.10870147255689425,1.2098487734089338
+med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari,readmit_30,4,0.011338127850616948,0.10837775044417111,1.2062457421731017
+med_insulin + pt_obat_berubah + pt_usia_>60,obat insulin + obat berubah (Ch) + usia >60 th,readmit_30,3,0.024477774123904433,0.10836814786681859,1.20613886536492
+dx_496 + pt_hba1c_tidak,dx 496 obstruksi saluran napas kronis (PPOK) + HbA1c tidak diperiksa,readmit_30,2,0.004932729014455041,0.10835427135678392,1.205984419631576
+dx_250 + med_insulin + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari,readmit_30,5,0.004160649690453382,0.10825892857142858,1.2049232532167864
+pt_hba1c_tidak + pt_rawat_8-14 + pt_riwayat_inap_0,HbA1c tidak diperiksa + rawat 8-14 hari + riwayat inap 0,readmit_30,3,0.009479418366909253,0.10817425354870289,1.2039808191358734
+pt_rawat_4-7 + pt_usia_>60,rawat 4-7 hari + usia >60 th,readmit_30,2,0.02712286069687308,0.10811580987119572,1.203330340261187
+dx_250 + med_insulin + pt_obat_berubah + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + obat berubah (Ch) + usia >60 th,readmit_30,4,0.008435681502981084,0.10803882072880425,1.2024734501262409
+dx_428 + med_insulin + pt_obat_berubah + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + obat insulin + obat berubah (Ch) + riwayat inap 0 + usia >60 th,readmit_30,5,0.004132054159934802,0.1080373831775701,1.2024574501627037
+pt_obat_berubah + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0,obat berubah (Ch) + pulang selain rumah + rawat 1-3 hari + riwayat inap 0,readmit_30,4,0.0047325603008249815,0.10802872062663185,1.2023610358604804
+dx_401 + pt_pulang_lain,dx 401 hipertensi esensial + pulang selain rumah,readmit_30,2,0.004275031812527702,0.10778658976207642,1.199666116255472
+med_glipizide + pt_hba1c_tidak + pt_rawat_4-7,obat glipizide + HbA1c tidak diperiksa + rawat 4-7 hari,readmit_30,3,0.004031969803119773,0.10775697363393198,1.199336488372189
+dx_428 + med_insulin + pt_hba1c_tidak + pt_riwayat_inap_0,dx 428 gagal jantung + obat insulin + HbA1c tidak diperiksa + riwayat inap 0,readmit_30,4,0.0056333195121602495,0.10753275109170306,1.1968408886226611
+dx_427 + med_insulin + pt_hba1c_tidak,dx 427 aritmia jantung + obat insulin + HbA1c tidak diperiksa,readmit_30,3,0.004203542986231252,0.10737764791818846,1.1951145883268648
+med_insulin + pt_usia_>60,obat insulin + usia >60 th,readmit_30,2,0.0346577829885189,0.10730886714772676,1.1943490574759958
+med_glipizide + pt_hba1c_tidak + pt_usia_>60,obat glipizide + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.008249810554610314,0.10728895500185942,1.1941274350389959
+med_metformin + pt_rawat_4-7 + pt_usia_>60,obat metformin + rawat 4-7 hari + usia >60 th,readmit_30,3,0.00534736420697445,0.10676562946046246,1.1883028151009236
+pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.008693041277648304,0.1067603160667252,1.1882436769609845
+dx_250 + pt_hba1c_tidak + pt_rawat_4-7,dx 250 diabetes mellitus + HbA1c tidak diperiksa + rawat 4-7 hari,readmit_30,3,0.00999413791624369,0.10660362970870825,1.1864997558015218
+dx_250 + med_insulin + pt_hba1c_tidak + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + HbA1c tidak diperiksa + usia >60 th,readmit_30,4,0.009050485409130553,0.10654771923918532,1.1858774715639497
+med_insulin + pt_obat_berubah + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + obat berubah (Ch) + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.008764530103944753,0.10653458463677441,1.1857312832719031
+dx_427 + pt_obat_berubah + pt_usia_>60,dx 427 aritmia jantung + obat berubah (Ch) + usia >60 th,readmit_30,3,0.004217840751490542,0.10649819494584838,1.1853262655486285
+pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,3,0.025149769091091064,0.10613008326294196,1.1812291778315442
+med_insulin + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.012010122817803578,0.10598031794095382,1.179562287891192
+dx_428 + med_insulin + pt_riwayat_inap_0,dx 428 gagal jantung + obat insulin + riwayat inap 0,readmit_30,3,0.007005904977052087,0.10592304366623433,1.17892482448442
+pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0,pulang selain rumah + rawat 1-3 hari + riwayat inap 0,readmit_30,3,0.011395318911654108,0.10587141339001063,1.1783501788527584
+dx_276 + med_insulin + pt_usia_>60,"dx 276 gangguan cairan, elektrolit, dan asam-basa + obat insulin + usia >60 th",readmit_30,3,0.004646773709269241,0.10582872028655162,1.1778750040677446
+dx_250 + pt_hba1c_tidak + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,5,0.00534736420697445,0.1057991513437058,1.1775459013574359
+pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7,HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari,readmit_30,3,0.013911725597289143,0.10578386605783865,1.1773757759311414
+pt_hba1c_tidak + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0,HbA1c tidak diperiksa + pulang selain rumah + rawat 1-3 hari + riwayat inap 0,readmit_30,4,0.009679587080539311,0.10568217296284733,1.1762439304892593
+med_insulin + pt_rawat_4-7,obat insulin + rawat 4-7 hari,readmit_30,2,0.02048869761656253,0.10556947104759098,1.1749895567376767
+dx_428 + med_insulin + pt_obat_berubah + pt_riwayat_inap_0,dx 428 gagal jantung + obat insulin + obat berubah (Ch) + riwayat inap 0,readmit_30,4,0.0049899200754922,0.10546993049259595,1.1738816690933567
+med_glipizide + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,obat glipizide + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.005533235155345219,0.10542086624897848,1.1733355834372698
+dx_250 + pt_hba1c_tidak + pt_obat_berubah + pt_rawat_4-7,dx 250 diabetes mellitus + HbA1c tidak diperiksa + obat berubah (Ch) + rawat 4-7 hari,readmit_30,4,0.00509000443230723,0.10532544378698225,1.1722735302204528
+med_glipizide + pt_usia_>60,obat glipizide + usia >60 th,readmit_30,2,0.009650991550020731,0.10528778661675246,1.1718544054363915
+dx_250 + med_insulin + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + usia >60 th,readmit_30,3,0.011423914442172688,0.1051039200210471,1.169807967885432
+pt_obat_berubah + pt_usia_>60,obat berubah (Ch) + usia >60 th,readmit_30,2,0.03078308860325131,0.1050756466569058,1.1694932849825985
+dx_427 + med_insulin + pt_usia_>60,dx 427 aritmia jantung + obat insulin + usia >60 th,readmit_30,3,0.004460902760898472,0.10487394957983193,1.1672483939470122
+dx_496,dx 496 obstruksi saluran napas kronis (PPOK),readmit_30,1,0.0057334038689752795,0.10483660130718954,1.166832707197031
+dx_250 + med_insulin + pt_rawat_4-7,dx 250 diabetes mellitus + obat insulin + rawat 4-7 hari,readmit_30,3,0.007949557484165225,0.10476728848690409,1.16606125462485
+pt_obat_berubah + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat berubah (Ch) + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.01075191947498606,0.10427066001109263,1.1605337733666183
+med_insulin + pt_obat_berubah + pt_rawat_4-7,obat insulin + obat berubah (Ch) + rawat 4-7 hari,readmit_30,3,0.014569422799216483,0.10424552429667519,1.160254012545156
+med_glyburide + pt_hba1c_tidak + pt_usia_>60,obat glyburide + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.007277562516978597,0.10411127019840458,1.1587597627222492
+dx_250 + med_insulin + pt_obat_berubah + pt_rawat_4-7,dx 250 diabetes mellitus + obat insulin + obat berubah (Ch) + rawat 4-7 hari,readmit_30,4,0.005819190460531019,0.10406545640501151,1.1582498546185407
+dx_428 + pt_hba1c_tidak + pt_rawat_1-3 + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + rawat 1-3 hari + usia >60 th,readmit_30,4,0.004418009465120601,0.10397039030955585,1.157191767765857
+med_metformin + pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,obat metformin + obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,4,0.004260734047268412,0.10394140216253923,1.1568691293205213
+dx_250 + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,dx 250 diabetes mellitus + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.006648460845569837,0.10386419477328568,1.1560098100952216
+med_glyburide + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,obat glyburide + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.005047111136529361,0.10361021426474905,1.153183003801848
+dx_428 + pt_rawat_1-3 + pt_usia_>60,dx 428 gagal jantung + rawat 1-3 hari + usia >60 th,readmit_30,3,0.00509000443230723,0.10360884749708964,1.1531677916603988
+med_glipizide + med_insulin + pt_hba1c_tidak,obat glipizide + obat insulin + HbA1c tidak diperiksa,readmit_30,3,0.004904133483936461,0.10359408033826638,1.153003432994699
+med_glipizide + med_insulin + pt_hba1c_tidak + pt_obat_berubah,obat glipizide + obat insulin + HbA1c tidak diperiksa + obat berubah (Ch),readmit_30,4,0.004904133483936461,0.10359408033826638,1.153003432994699
+dx_250 + pt_obat_berubah + pt_usia_>60,dx 250 diabetes mellitus + obat berubah (Ch) + usia >60 th,readmit_30,3,0.01072332394446748,0.1035625517812759,1.152652519754013
+dx_250 + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,dx 250 diabetes mellitus + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.008364192676684635,0.1035031847133758,1.1519917635324979
+dx_599 + pt_usia_>60,dx 599 gangguan saluran kemih lainnya + usia >60 th,readmit_30,2,0.00536166197223374,0.10347682119205298,1.1516983372045477
+med_insulin + pt_hba1c_diperiksa + pt_obat_berubah + pt_usia_>60,obat insulin + HbA1c diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.004675369239787821,0.10308953341740228,1.1473878193422236
+dx_427 + pt_rawat_4-7,dx 427 aritmia jantung + rawat 4-7 hari,readmit_30,2,0.004232138516749832,0.10299234516353514,1.1463061128394034
+dx_250 + pt_pulang_lain + pt_rawat_1-3 + pt_riwayat_inap_0,dx 250 diabetes mellitus + pulang selain rumah + rawat 1-3 hari + riwayat inap 0,readmit_30,4,0.004503796056676342,0.10297482837528604,1.1461111507631891
+dx_250 + pt_obat_berubah + pt_rawat_4-7,dx 250 diabetes mellitus + obat berubah (Ch) + rawat 4-7 hari,readmit_30,3,0.007105989333867116,0.10294117647058823,1.1457366046354887
+med_glipizide + pt_rawat_4-7,obat glipizide + rawat 4-7 hari,readmit_30,2,0.004947026779714331,0.10291493158834028,1.145444498761952
+pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_31-60,pulang selain rumah + riwayat inap 0 + usia 31-60 th,readmit_30,3,0.006462589897199068,0.10275062514207775,1.1436157659233068
+pt_hba1c_tidak + pt_pulang_lain + pt_riwayat_inap_0 + pt_usia_31-60,HbA1c tidak diperiksa + pulang selain rumah + riwayat inap 0 + usia 31-60 th,readmit_30,4,0.004904133483936461,0.10247983268598745,1.140601842439632
+med_glipizide + med_insulin + pt_obat_berubah + pt_usia_>60,obat glipizide + obat insulin + obat berubah (Ch) + usia >60 th,readmit_30,4,0.004375116169342732,0.10244392366923334,1.1402021746260103
+med_glipizide + med_insulin + pt_usia_>60,obat glipizide + obat insulin + usia >60 th,readmit_30,3,0.004375116169342732,0.10244392366923334,1.1402021746260103
+dx_427 + pt_obat_berubah,dx 427 aritmia jantung + obat berubah (Ch),readmit_30,2,0.004718262535565691,0.10232558139534884,1.1388850236110906
+pt_obat_berubah + pt_rawat_4-7,obat berubah (Ch) + rawat 4-7 hari,readmit_30,2,0.017714931156260275,0.10220242514229151,1.1375142929466917
+dx_276 + pt_hba1c_tidak + pt_usia_>60,"dx 276 gangguan cairan, elektrolit, dan asam-basa + HbA1c tidak diperiksa + usia >60 th",readmit_30,3,0.0067342474371255776,0.10208062418725618,1.1361586467665314
+med_glyburide + pt_usia_>60,obat glyburide + usia >60 th,readmit_30,2,0.008607254686092563,0.10206849779586301,1.1360236798759475
+pt_hba1c_tidak + pt_rawat_4-7,HbA1c tidak diperiksa + rawat 4-7 hari,readmit_30,2,0.029238929955247996,0.10203063413660629,1.1356022568663877
+dx_428 + pt_obat_berubah + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + obat berubah (Ch) + riwayat inap 0 + usia >60 th,readmit_30,4,0.004804049127121431,0.10194174757281553,1.1346129482798044
+med_glipizide + pt_obat_berubah + pt_usia_>60,obat glipizide + obat berubah (Ch) + usia >60 th,readmit_30,3,0.006548376488754807,0.10193634542621856,1.1345528223194068
+dx_276 + pt_rawat_4-7,"dx 276 gangguan cairan, elektrolit, dan asam-basa + rawat 4-7 hari",readmit_30,2,0.004675369239787821,0.10186915887850467,1.1338050351880165
+dx_428 + pt_hba1c_tidak + pt_rawat_1-3,dx 428 gagal jantung + HbA1c tidak diperiksa + rawat 1-3 hari,readmit_30,3,0.00531876867645587,0.10172272354388844,1.1321752080495069
+dx_250 + pt_rawat_4-7,dx 250 diabetes mellitus + rawat 4-7 hari,readmit_30,2,0.012796499907064525,0.10162370841376178,1.1310731683906607
+med_glyburide + pt_rawat_4-7,obat glyburide + rawat 4-7 hari,readmit_30,2,0.0043036273430462815,0.10144927536231885,1.1291317263074383
+dx_428 + pt_rawat_1-3,dx 428 gagal jantung + rawat 1-3 hari,readmit_30,2,0.006205230122531848,0.10142556672119654,1.1288678488299184
+dx_276 + pt_usia_>60,"dx 276 gangguan cairan, elektrolit, dan asam-basa + usia >60 th",readmit_30,2,0.008078237371498835,0.10139985642498206,1.12858169290574
+med_metformin + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,obat metformin + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.004475200526157762,0.101360103626943,1.1281392437574826
+dx_427 + med_insulin,dx 427 aritmia jantung + obat insulin,readmit_30,2,0.0049899200754922,0.10130624092888244,1.1275397512423562
+dx_599 + pt_hba1c_tidak + pt_usia_>60,dx 599 gangguan saluran kemih lainnya + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.004360818404083442,0.10122801194822437,1.1266690616917188
+med_glyburide + pt_obat_berubah + pt_usia_>60,obat glyburide + obat berubah (Ch) + usia >60 th,readmit_30,3,0.006062252469938949,0.10114503816793893,1.1257455624608237
+dx_427 + pt_hba1c_tidak + pt_usia_>60,dx 427 aritmia jantung + HbA1c tidak diperiksa + usia >60 th,readmit_30,3,0.007949557484165225,0.10109090909090909,1.125143105144378
+dx_428 + pt_hba1c_tidak + pt_obat_berubah + pt_riwayat_inap_0,dx 428 gagal jantung + HbA1c tidak diperiksa + obat berubah (Ch) + riwayat inap 0,readmit_30,4,0.0046181781787506615,0.10106382978723404,1.1248417121497352
+dx_276 + med_insulin + pt_hba1c_tidak,"dx 276 gangguan cairan, elektrolit, dan asam-basa + obat insulin + HbA1c tidak diperiksa",readmit_30,3,0.005433150798530189,0.10103695825578303,1.1245426316625908
+dx_428 + pt_obat_berubah + pt_riwayat_inap_0,dx 428 gagal jantung + obat berubah (Ch) + riwayat inap 0,readmit_30,3,0.005862083756308889,0.10076185795035636,1.1214807617609601
+pt_hba1c_diperiksa + pt_obat_berubah + pt_usia_>60,HbA1c diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,3,0.0056333195121602495,0.10061287027579162,1.1198225270463307
+med_glipizide + pt_hba1c_tidak,obat glipizide + HbA1c tidak diperiksa,readmit_30,2,0.01042307087402239,0.10048242591316334,1.118370679629624
+med_insulin + pt_hba1c_diperiksa + pt_obat_berubah + pt_riwayat_inap_0 + pt_usia_>60,obat insulin + HbA1c diperiksa + obat berubah (Ch) + riwayat inap 0 + usia >60 th,readmit_30,5,0.004146351925194092,0.10038075458636206,1.117239076467974
+pt_hba1c_tidak + pt_rawat_4-7 + pt_riwayat_inap_0 + pt_usia_>60,HbA1c tidak diperiksa + rawat 4-7 hari + riwayat inap 0 + usia >60 th,readmit_30,4,0.018029481991964656,0.1002942813966436,1.1162766287655395
+dx_428 + pt_riwayat_inap_0 + pt_usia_>60,dx 428 gagal jantung + riwayat inap 0 + usia >60 th,readmit_30,3,0.010365879812985231,0.10029049661087287,1.116234504051728
+med_insulin + pt_hba1c_tidak + pt_obat_berubah,obat insulin + HbA1c tidak diperiksa + obat berubah (Ch),readmit_30,3,0.02703707410531734,0.1001164760694621,1.1142976532104152

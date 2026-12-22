@@ -1,0 +1,3 @@
+antecedent_item,consequent_item,antecedent_nama,consequent_nama,support,confidence,lift,melibatkan_dx_250
+med_metformin + med_rosiglitazone,dx_250,metformin + rosiglitazone,250 diabetes mellitus,0.011389712878491073,0.48568019093078757,1.249211541259682,True
+med_glipizide + med_metformin,dx_250,glipizide + metformin,250 diabetes mellitus,0.01753232215816869,0.47034534534534533,1.2097689894602008,True

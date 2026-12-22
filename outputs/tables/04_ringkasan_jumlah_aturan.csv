@@ -1,0 +1,7 @@
+tahap,jumlah
+"Total frequent itemsets (minSupport 0,4%)",23701
+Total seluruh aturan (minConfidence 10%),94184
+Aturan dengan konsekuen persis [readmit_30] (sebelum saring lift),395
+"Aturan [readmit_30] setelah saring lift >= 1,3",238
+"Aturan redundan dibuang (tanpa kenaikan conf >= 0,01)",222
+Aturan [readmit_30] non-redundan akhir,16

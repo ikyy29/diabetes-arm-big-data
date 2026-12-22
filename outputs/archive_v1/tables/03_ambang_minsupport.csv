@@ -1,0 +1,4 @@
+minSupport,minSupport_persen,minConfidence,jumlah_itemset_total,jumlah_itemset_ukuran>=2,jumlah_aturan,jumlah_aturan_lift>1.2
+0.005,0.5,0.3,411,313,235,80
+0.01,1.0,0.3,195,135,112,38
+0.02,2.0,0.3,86,50,44,9

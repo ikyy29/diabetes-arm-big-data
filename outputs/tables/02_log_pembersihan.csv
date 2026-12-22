@@ -1,0 +1,5 @@
+langkah,baris_sebelum,baris_dibuang,baris_sesudah,pasien_unik_sesudah,alasan
+0. Data mentah,101766,0,101766,71518,Titik awal (data/raw/diabetic_data.csv)
+"1. Buang meninggal/hospice (ASUMSI ID 11,13,14,19,20,21)",101766,2423,99343,69990,"Sesuai description.pdf Bag. 2.3 (asumsi ID dari UCI); 2,399 pasien unik punya >=1 kunjungan dibuang, 1,528 pasien hilang seluruhnya"
+2. Kunjungan pertama per patient_nbr (encounter_id terkecil),99343,29353,69990,69990,Hindari bobot berlebih pasien dengan banyak kunjungan
+3. Buang kunjungan < 2 item,69990,49,69941,69941,Tidak dapat membentuk aturan A -> B

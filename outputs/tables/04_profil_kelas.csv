@@ -1,0 +1,12 @@
+indikator,readmit_30_eq_1,readmit_30_eq_0,selisih_1_kurang_0,keseluruhan
+Jumlah transaksi,6284.0,63657.0,-57373.0,69941.0
+Proporsi terhadap total (%),8.9847,91.0153,-82.0306,100.0
+"Rata-rata lama rawat (time_in_hospital, hari)",4.7941,4.2225,0.5716,4.2739
+Rata-rata jumlah obat (num_medications),16.6221,15.5763,1.0458,15.6703
+Rata-rata prosedur lab (num_lab_procedures),44.9066,42.6752,2.2314,42.8757
+Rata-rata jumlah diagnosis (number_diagnoses),7.5151,7.1977,0.3174,7.2262
+Riwayat rawat inap >= 1 (%),20.0827,10.8849,9.1978,11.7113
+Usia > 60 tahun / [60-100) (%),73.1859,65.4916,7.6943,66.1829
+Dipulangkan ke rumah / ID=1 (%),48.9975,64.7391,-15.7416,63.3248
+HbA1c diperiksa / bukan 'None' (%),17.1706,18.4646,-1.294,18.3483
+Insulin diresepkan (%),54.774,50.7093,4.0647,51.0745

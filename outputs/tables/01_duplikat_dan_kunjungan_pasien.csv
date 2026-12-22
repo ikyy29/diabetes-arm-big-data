@@ -1,0 +1,13 @@
+metrik,nilai,persen
+Total baris (kunjungan),101766.0,100.0
+Baris duplikat penuh (50 kolom identik),0.0,0.0
+Baris duplikat tanpa encounter_id,0.0,0.0
+Jumlah encounter_id unik,101766.0,100.0
+Jumlah pasien unik (patient_nbr),71518.0,70.2769
+Pasien dengan tepat 1 kunjungan,54745.0,76.5472
+Pasien dengan >1 kunjungan,16773.0,23.4528
+Total kunjungan berasal dari pasien >1 kunjungan,47021.0,46.205
+Rata-rata kunjungan per pasien,1.4229,
+Median kunjungan per pasien,1.0,
+Persentil ke-90 kunjungan per pasien,2.0,
+Maksimum kunjungan per 1 pasien,40.0,

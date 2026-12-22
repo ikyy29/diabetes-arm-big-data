@@ -1,0 +1,6 @@
+dimensi,kategori,jumlah_transaksi,jumlah_readmit_30,tingkat_readmisi_persen,rasio_terhadap_baseline
+Riwayat rawat inap (number_inpatient),0 kali,61750,5022,8.1328,0.9052
+Riwayat rawat inap (number_inpatient),1 kali,5795,747,12.8904,1.4347
+Riwayat rawat inap (number_inpatient),>=2 kali,2396,515,21.4942,2.3923
+Kondisi pemulangan (discharge_disposition_id),Pulang ke rumah,44290,3079,6.9519,0.7737
+Kondisi pemulangan (discharge_disposition_id),Lainnya (bukan rumah),25651,3205,12.4946,1.3907

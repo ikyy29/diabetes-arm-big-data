@@ -1,0 +1,7 @@
+komponen_item,mean,std,min,p25,median,p75,p90,max,kunjungan_nol_item,persen_nol_item
+Diagnosis non-missing (sebelum deduplikasi),2.9823,0.1514,0,3.0,3.0,3.0,3.0,3,1,0.001
+Item diagnosis unik (kode asli),2.9274,0.2738,0,3.0,3.0,3.0,3.0,3,1,0.001
+Item diagnosis unik (jika 250.xx -> 250),2.9206,0.2844,0,3.0,3.0,3.0,3.0,3,1,0.001
+Item obat diabetes diresepkan (Steady/Up/Down),1.1797,0.9202,0,1.0,1.0,2.0,2.0,6,23403,22.9969
+Total item unik per kunjungan (kode diagnosis asli + obat),4.1071,0.962,0,3.0,4.0,5.0,5.0,9,1,0.001
+Total item unik per kunjungan (diagnosis 250.xx->250 + obat),4.1003,0.9657,0,3.0,4.0,5.0,5.0,9,1,0.001

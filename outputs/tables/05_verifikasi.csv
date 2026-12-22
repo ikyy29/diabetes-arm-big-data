@@ -1,0 +1,61 @@
+kelompok,item_atau_indikator,metrik,FP-Growth,Pandas,Selisih,Abs_Selisih,Selisih_gt_0_01
+a. Jumlah transaksi,Jumlah transaksi akhir,jumlah,69941.0,69941.0,0.0,0.0,False
+a. Jumlah transaksi,Jumlah readmit_30 == 1 (<30 hari),jumlah,6284.0,6284.0,0.0,0.0,False
+a. Jumlah transaksi,Persen readmit_30 == 1 (%),persen,8.9847,8.984716,1.569e-05,1.569e-05,False
+b. Profil kelas (readmit_30 = 1),Jumlah transaksi,nilai,6284.0,6284.0,0.0,0.0,False
+b. Profil kelas (readmit_30 = 1),Proporsi terhadap total (%),nilai,8.9847,8.984716,1.569e-05,1.569e-05,False
+b. Profil kelas (readmit_30 = 1),"Rata-rata lama rawat (time_in_hospital, hari)",nilai,4.7941,4.79408,-1.98e-05,1.98e-05,False
+b. Profil kelas (readmit_30 = 1),Rata-rata jumlah obat (num_medications),nilai,16.6221,16.622056,-4.398e-05,4.398e-05,False
+b. Profil kelas (readmit_30 = 1),Rata-rata prosedur lab (num_lab_procedures),nilai,44.9066,44.906588,-1.184e-05,1.184e-05,False
+b. Profil kelas (readmit_30 = 1),Rata-rata jumlah diagnosis (number_diagnoses),nilai,7.5151,7.515118,1.776e-05,1.776e-05,False
+b. Profil kelas (readmit_30 = 1),Riwayat rawat inap >= 1 (%),nilai,20.0827,20.08275,4.984e-05,4.984e-05,False
+b. Profil kelas (readmit_30 = 1),Usia > 60 tahun / [60-100) (%),nilai,73.1859,73.185869,-3.113e-05,3.113e-05,False
+b. Profil kelas (readmit_30 = 1),Dipulangkan ke rumah / ID=1 (%),nilai,48.9975,48.997454,-4.615e-05,4.615e-05,False
+b. Profil kelas (readmit_30 = 1),HbA1c diperiksa / bukan 'None' (%),nilai,17.1706,17.170592,-8.02e-06,8.02e-06,False
+b. Profil kelas (readmit_30 = 1),Insulin diresepkan (%),nilai,54.774,54.774029,2.928e-05,2.928e-05,False
+b. Profil kelas (readmit_30 = 0),Jumlah transaksi,nilai,63657.0,63657.0,0.0,0.0,False
+b. Profil kelas (readmit_30 = 0),Proporsi terhadap total (%),nilai,91.0153,91.015284,-1.569e-05,1.569e-05,False
+b. Profil kelas (readmit_30 = 0),"Rata-rata lama rawat (time_in_hospital, hari)",nilai,4.2225,4.222521,2.07e-05,2.07e-05,False
+b. Profil kelas (readmit_30 = 0),Rata-rata jumlah obat (num_medications),nilai,15.5763,15.576323,2.311e-05,2.311e-05,False
+b. Profil kelas (readmit_30 = 0),Rata-rata prosedur lab (num_lab_procedures),nilai,42.6752,42.675197,-3.24e-06,3.24e-06,False
+b. Profil kelas (readmit_30 = 0),Rata-rata jumlah diagnosis (number_diagnoses),nilai,7.1977,7.197653,-4.695e-05,4.695e-05,False
+b. Profil kelas (readmit_30 = 0),Riwayat rawat inap >= 1 (%),nilai,10.8849,10.884899,-1.25e-06,1.25e-06,False
+b. Profil kelas (readmit_30 = 0),Usia > 60 tahun / [60-100) (%),nilai,65.4916,65.491619,1.915e-05,1.915e-05,False
+b. Profil kelas (readmit_30 = 0),Dipulangkan ke rumah / ID=1 (%),nilai,64.7391,64.739149,4.888e-05,4.888e-05,False
+b. Profil kelas (readmit_30 = 0),HbA1c diperiksa / bukan 'None' (%),nilai,18.4646,18.464584,-1.637e-05,1.637e-05,False
+b. Profil kelas (readmit_30 = 0),Insulin diresepkan (%),nilai,50.7093,50.70927,-3.001e-05,3.001e-05,False
+c. Tingkat readmisi subgrup,Riwayat rawat inap (number_inpatient): 0 kali,tingkat_readmisi_persen,8.1328,8.132794,-6.48e-06,6.48e-06,False
+c. Tingkat readmisi subgrup,Riwayat rawat inap (number_inpatient): 1 kali,tingkat_readmisi_persen,12.8904,12.890423,2.278e-05,2.278e-05,False
+c. Tingkat readmisi subgrup,Riwayat rawat inap (number_inpatient): >=2 kali,tingkat_readmisi_persen,21.4942,21.494157,-4.307e-05,4.307e-05,False
+c. Tingkat readmisi subgrup,Kondisi pemulangan (discharge_disposition_id): Pulang ke rumah,tingkat_readmisi_persen,6.9519,6.951908,7.88e-06,7.88e-06,False
+c. Tingkat readmisi subgrup,Kondisi pemulangan (discharge_disposition_id): Lainnya (bukan rumah),tingkat_readmisi_persen,12.4946,12.49464,3.959e-05,3.959e-05,False
+d1. Top-5 aturan readmit_30,pt_riwayat_inap_2+ -> readmit_30,support,0.007363,0.007363,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_riwayat_inap_2+ -> readmit_30,confidence,0.214942,0.214942,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_riwayat_inap_2+ -> readmit_30,lift,2.392302,2.392302,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_pulang_lain + pt_riwayat_inap_1 -> readmit_30,support,0.005362,0.005362,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_pulang_lain + pt_riwayat_inap_1 -> readmit_30,confidence,0.157895,0.157895,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_pulang_lain + pt_riwayat_inap_1 -> readmit_30,lift,1.75737,1.75737,0.0,0.0,False
+d1. Top-5 aturan readmit_30,dx_250 + pt_pulang_lain + pt_rawat_4-7 -> readmit_30,support,0.007135,0.007135,0.0,0.0,False
+d1. Top-5 aturan readmit_30,dx_250 + pt_pulang_lain + pt_rawat_4-7 -> readmit_30,confidence,0.14249,0.14249,0.0,0.0,False
+d1. Top-5 aturan readmit_30,dx_250 + pt_pulang_lain + pt_rawat_4-7 -> readmit_30,lift,1.585916,1.585916,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_rawat_4-7 + pt_riwayat_inap_1 -> readmit_30,support,0.004361,0.004361,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_rawat_4-7 + pt_riwayat_inap_1 -> readmit_30,confidence,0.139908,0.139908,0.0,0.0,False
+d1. Top-5 aturan readmit_30,pt_rawat_4-7 + pt_riwayat_inap_1 -> readmit_30,lift,1.557181,1.557181,0.0,0.0,False
+d1. Top-5 aturan readmit_30,med_insulin + pt_riwayat_inap_1 -> readmit_30,support,0.006205,0.006205,0.0,0.0,False
+d1. Top-5 aturan readmit_30,med_insulin + pt_riwayat_inap_1 -> readmit_30,confidence,0.13973,0.13973,0.0,0.0,False
+d1. Top-5 aturan readmit_30,med_insulin + pt_riwayat_inap_1 -> readmit_30,lift,1.555192,1.555192,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_411 + med_insulin -> dx_414,support,0.015284,0.015284,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_411 + med_insulin -> dx_414,confidence,0.840409,0.840409,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_411 + med_insulin -> dx_414,lift,6.23584,6.23584,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_411 -> dx_414,support,0.030283,0.030283,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_411 -> dx_414,confidence,0.839144,0.839144,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_411 -> dx_414,lift,6.226457,6.226457,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_413 -> dx_414,support,0.010452,0.010452,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_413 -> dx_414,confidence,0.640666,0.640666,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_413 -> dx_414,lift,4.753748,4.753748,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_425 -> dx_428,support,0.01171,0.01171,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_425 -> dx_428,confidence,0.499695,0.499695,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_425 -> dx_428,lift,3.334208,3.334208,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_410 -> dx_414,support,0.017786,0.017786,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_410 -> dx_414,confidence,0.382534,0.382534,0.0,0.0,False
+d2. Top-5 aturan pola umum,dx_410 -> dx_414,lift,2.838404,2.838404,0.0,0.0,False

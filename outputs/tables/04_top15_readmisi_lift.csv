@@ -1,0 +1,16 @@
+peringkat,antecedent_item,antecedent_nama,consequent_item,panjang_antecedent,support,confidence,lift
+1,pt_riwayat_inap_2+,riwayat inap 2+,readmit_30,1,0.007363349108534336,0.2149415692821369,2.392302402476438
+2,pt_pulang_lain + pt_riwayat_inap_1,pulang selain rumah + riwayat inap 1,readmit_30,2,0.00536166197223374,0.15789473684210525,1.7573704311702234
+3,dx_250 + pt_pulang_lain + pt_rawat_4-7,dx 250 diabetes mellitus + pulang selain rumah + rawat 4-7 hari,readmit_30,3,0.007134584864385697,0.14249000571102227,1.5859155775675697
+4,pt_rawat_4-7 + pt_riwayat_inap_1,rawat 4-7 hari + riwayat inap 1,readmit_30,2,0.004360818404083442,0.13990825688073394,1.5571806802188752
+5,med_insulin + pt_riwayat_inap_1,obat insulin + riwayat inap 1,readmit_30,2,0.006205230122531848,0.13972955569864778,1.5551917337872572
+6,dx_403,dx 403 penyakit ginjal kronis hipertensi,readmit_30,1,0.005976465878383208,0.13290937996820348,1.4792830910814958
+7,pt_riwayat_inap_1,riwayat inap 1,readmit_30,1,0.01068043064868961,0.12890422778257118,1.434705696266838
+8,dx_250 + pt_rawat_8-14,dx 250 diabetes mellitus + rawat 8-14 hari,readmit_30,2,0.00510430219756652,0.12837108953613807,1.4287718607967907
+9,pt_pulang_lain,pulang selain rumah,readmit_30,1,0.045824337656024366,0.12494639585201357,1.3906549764935838
+10,dx_428 + med_insulin,dx 428 gagal jantung + obat insulin,readmit_30,2,0.009622396019502152,0.12017857142857143,1.3375890299627171
+11,dx_250 + pt_obat_berubah + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + obat berubah (Ch) + rawat 4-7 hari + usia >60 th,readmit_30,4,0.004589582648232081,0.11933085501858737,1.3281539355275331
+12,med_insulin + pt_hba1c_tidak + pt_rawat_4-7 + pt_usia_>60,obat insulin + HbA1c tidak diperiksa + rawat 4-7 hari + usia >60 th,readmit_30,4,0.012496246836619436,0.11876613670335644,1.3218686134897282
+13,dx_250 + med_insulin + pt_rawat_4-7 + pt_usia_>60,dx 250 diabetes mellitus + obat insulin + rawat 4-7 hari + usia >60 th,readmit_30,4,0.0048469424228993006,0.11869747899159663,1.3211044522837778
+14,dx_428 + pt_hba1c_tidak + pt_obat_berubah + pt_usia_>60,dx 428 gagal jantung + HbA1c tidak diperiksa + obat berubah (Ch) + usia >60 th,readmit_30,4,0.00536166197223374,0.1179245283018868,1.3125015012670693
+15,pt_rawat_8-14,rawat 8-14 hari,readmit_30,1,0.01645672781344276,0.11786994367639529,1.311893973690446

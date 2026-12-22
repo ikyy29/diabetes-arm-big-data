@@ -1,0 +1,21 @@
+antecedent_item,consequent_item,antecedent_nama,consequent_nama,support,confidence,lift,melibatkan_dx_250
+dx_401,dx_250,401 hipertensi esensial,250 diabetes mellitus,0.07123146652178265,0.5044552450384772,1.2802389162609722,True
+med_glyburide,med_metformin,glyburide,metformin,0.042364278463276187,0.3810442386831276,1.788031875057808,False
+dx_401 + med_insulin,dx_250,401 hipertensi esensial + insulin,250 diabetes mellitus,0.03227005619021747,0.5449058425881217,1.3828970404026204,True
+dx_250 + dx_276,med_insulin,"250 diabetes mellitus + 276 gangguan cairan, elektrolit, dan asam-basa",insulin,0.03074019530747344,0.7380707174733951,1.4450871745928762,True
+dx_411,dx_414,411 bentuk akut/subakut lain penyakit jantung iskemik (perlu verifikasi),414 penyakit jantung iskemik kronis lainnya,0.030282666819176164,0.8391442155309033,6.22645720119318,False
+dx_584,med_insulin,584 gagal ginjal akut (perlu verifikasi),insulin,0.024091734461903606,0.67078025477707,1.3133374894844367,False
+med_rosiglitazone,med_metformin,rosiglitazone,metformin,0.023834374687236384,0.3576485732675391,1.6782488334723216,False
+dx_250 + dx_401,med_metformin,250 diabetes mellitus + 401 hipertensi esensial,metformin,0.023333952903161235,0.32757928542753917,1.5371501376777938,True
+dx_401 + med_metformin,dx_250,401 hipertensi esensial + metformin,250 diabetes mellitus,0.023333952903161235,0.5724307260610312,1.452751457289255,True
+dx_682,dx_250,682 selulitis dan abses lainnya,250 diabetes mellitus,0.02000257359774667,0.49225897255453904,1.2492864327238657,True
+med_glipizide + med_insulin,med_metformin,glipizide + insulin,metformin,0.019630831701005134,0.3163594470046083,1.4845015822173302,False
+dx_250 + med_glyburide,med_metformin,250 diabetes mellitus + glyburide,metformin,0.019344876395819333,0.4577131258457375,2.147796963084651,True
+med_glyburide + med_insulin,med_metformin,glyburide + insulin,metformin,0.018329735062409744,0.39714993804213133,1.8636070994032008,False
+dx_707,med_insulin,707 ulkus kronis pada kulit (perlu verifikasi),insulin,0.018143864114038975,0.6190243902439024,1.2120033838544533,False
+dx_250 + med_glipizide,med_metformin,250 diabetes mellitus + glipizide,metformin,0.017872206574112467,0.36064627813040967,1.6923154202428032,True
+dx_410,dx_414,410 infark miokard akut,414 penyakit jantung iskemik kronis lainnya,0.017786419982556725,0.38253382533825336,2.838404230636832,False
+dx_518,med_insulin,518 penyakit paru lainnya (perlu verifikasi),insulin,0.017143020545888676,0.6587912087912088,1.289863835565364,False
+dx_707,dx_250,707 ulkus kronis pada kulit (perlu verifikasi),250 diabetes mellitus,0.01598490155988619,0.5453658536585366,1.3840644860383797,True
+dx_411 + med_insulin,dx_414,411 bentuk akut/subakut lain penyakit jantung iskemik (perlu verifikasi) + insulin,414 penyakit jantung iskemik kronis lainnya,0.015284311062180981,0.8404088050314465,6.235840466019988,False
+dx_715,dx_250,715 osteoartrosis dan gangguan terkait (perlu verifikasi),250 diabetes mellitus,0.014984057991735892,0.4915572232645403,1.24750548831036,True

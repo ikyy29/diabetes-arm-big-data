@@ -1,0 +1,4 @@
+langkah,baris_sebelum,baris_dibuang,baris_sesudah,alasan
+0. Data mentah,101766,0,101766,Titik awal (101.766 kunjungan)
+1. Kunjungan pertama per patient_nbr,101766,30248,71518,Hindari bobot berlebih pasien dengan banyak kunjungan
+2. Buang kunjungan < 2 item,71518,50,71468,Tidak dapat membentuk aturan A -> B

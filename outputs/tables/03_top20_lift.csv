@@ -1,0 +1,21 @@
+antecedent_item,consequent_item,antecedent_nama,consequent_nama,support,confidence,lift,melibatkan_dx_250
+dx_411 + med_insulin,dx_414,411 bentuk akut/subakut lain penyakit jantung iskemik (perlu verifikasi) + insulin,414 penyakit jantung iskemik kronis lainnya,0.015284311062180981,0.8404088050314465,6.235840466019988,False
+dx_411,dx_414,411 bentuk akut/subakut lain penyakit jantung iskemik (perlu verifikasi),414 penyakit jantung iskemik kronis lainnya,0.030282666819176164,0.8391442155309033,6.22645720119318,False
+dx_413,dx_414,413 angina pektoris (perlu verifikasi),414 penyakit jantung iskemik kronis lainnya,0.01045166640454097,0.6406660823838738,4.75374776872592,False
+dx_425,dx_428,425 kardiomiopati (perlu verifikasi),428 gagal jantung,0.011709869747358487,0.4996949359365467,3.3342075476376656,False
+dx_410,dx_414,410 infark miokard akut,414 penyakit jantung iskemik kronis lainnya,0.017786419982556725,0.38253382533825336,2.838404230636832,False
+dx_584,dx_276,584 gagal ginjal akut (perlu verifikasi),"276 gangguan cairan, elektrolit, dan asam-basa",0.012210291531433637,0.33996815286624205,2.8266420089892814,False
+dx_250 + med_glyburide,med_metformin,250 diabetes mellitus + glyburide,metformin,0.019344876395819333,0.4577131258457375,2.147796963084651,True
+dx_250 + med_rosiglitazone,med_metformin,250 diabetes mellitus + rosiglitazone,metformin,0.011624083155802748,0.4205897568546301,1.9735973286930348,True
+dx_715,med_metformin,715 osteoartrosis dan gangguan terkait (perlu verifikasi),metformin,0.012181696000915057,0.399624765478424,1.8752201088444451,False
+med_glyburide + med_insulin,med_metformin,glyburide + insulin,metformin,0.018329735062409744,0.39714993804213133,1.8636070994032008,False
+med_glyburide,med_metformin,glyburide,metformin,0.042364278463276187,0.3810442386831276,1.788031875057808,False
+dx_250 + med_glipizide,med_metformin,250 diabetes mellitus + glipizide,metformin,0.017872206574112467,0.36064627813040967,1.6923154202428032,True
+med_rosiglitazone,med_metformin,rosiglitazone,metformin,0.023834374687236384,0.3576485732675391,1.6782488334723216,False
+med_insulin + med_rosiglitazone,med_metformin,insulin + rosiglitazone,metformin,0.012524842367138016,0.35523114355231145,1.666905160093406,False
+dx_250 + med_pioglitazone,med_metformin,250 diabetes mellitus + pioglitazone,metformin,0.01023719992565162,0.34241989478718315,1.606788987675973,True
+dx_250 + dx_401,med_metformin,250 diabetes mellitus + 401 hipertensi esensial,metformin,0.023333952903161235,0.32757928542753917,1.5371501376777938,True
+dx_250 + dx_401 + med_insulin,med_metformin,250 diabetes mellitus + 401 hipertensi esensial + insulin,metformin,0.01022290216039233,0.31679220203810365,1.4865322645251262,True
+dx_707 + med_insulin,dx_250,707 ulkus kronis pada kulit (perlu verifikasi) + insulin,250 diabetes mellitus,0.01062323958765245,0.5855003940110323,1.4859204999283575,True
+med_glipizide + med_insulin,med_metformin,glipizide + insulin,metformin,0.019630831701005134,0.3163594470046083,1.4845015822173302,False
+dx_401 + med_insulin + med_metformin,dx_250,401 hipertensi esensial + insulin + metformin,250 diabetes mellitus,0.01022290216039233,0.5794165316045381,1.470480483216118,True

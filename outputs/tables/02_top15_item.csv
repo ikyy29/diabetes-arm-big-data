@@ -1,0 +1,16 @@
+peringkat,item,jumlah_transaksi,support_persen
+1,med_insulin,35722,51.0745
+2,dx_250,27559,39.4032
+3,med_metformin,14905,21.3108
+4,dx_428,10482,14.9869
+5,dx_401,9876,14.1205
+6,dx_414,9426,13.4771
+7,med_glipizide,9010,12.8823
+8,dx_276,8412,12.0273
+9,med_glyburide,7776,11.1179
+10,dx_427,7506,10.7319
+11,med_pioglitazone,5266,7.5292
+12,med_rosiglitazone,4661,6.6642
+13,dx_599,4373,6.2524
+14,dx_786,3834,5.4818
+15,dx_496,3825,5.4689

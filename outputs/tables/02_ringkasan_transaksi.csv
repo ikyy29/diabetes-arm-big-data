@@ -1,0 +1,10 @@
+ukuran,nilai
+Jumlah transaksi akhir,69941
+Jumlah item unik,880
+  - item diagnosis (dx_),860
+  - item obat (med_),20
+Rata-rata item per transaksi,4.1087
+Median item per transaksi,4.0
+Min / Maks item per transaksi,2 / 9
+Jumlah readmit_30 == 1 (<30 hari),6284
+Persen readmit_30 == 1 (%),8.9847
