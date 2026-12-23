@@ -1,8 +1,0 @@
-ukuran,nilai
-Jumlah transaksi akhir,71468
-Jumlah item unik,883
-  - item diagnosis (dx_),863
-  - item obat (med_),20
-Rata-rata item per transaksi,4.1019
-Median item per transaksi,4.0
-Min / Maks item per transaksi,2 / 9

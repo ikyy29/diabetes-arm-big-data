@@ -1,7 +1,0 @@
-ukuran,nilai
-Transaksi bagian A,35784.0
-Transaksi bagian B,35684.0
-"% top-20 muncul sebagai aturan di A dan B (support>=1%, conf>=30%)",75.0
-"% top-20 muncul di A dan B dengan lift>1,2 di keduanya",75.0
-% top-20 muncul di A,75.0
-% top-20 muncul di B,100.0

@@ -55,5 +55,4 @@ python src/plot_jaringan_top10.py
 - `outputs/` — Luaran hasil eksperimen.
   - `outputs/tables/` — Tabel ringkasan, metrik, aturan asosiasi, dan hasil verifikasi.
   - `outputs/figures/` — Grafik dan visualisasi data.
-  - `outputs/archive_v1/` — Arsip luaran versi awal (sebelum pengecualian meninggal/hospice).
 - `report/` — Draf dan berkas laporan akhir proyek.
